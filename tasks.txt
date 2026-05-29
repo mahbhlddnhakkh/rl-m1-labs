@@ -1,0 +1,66 @@
+https://github.com/yandexdataschool/Practical_RL
+
+
+
+Неделя 1
+Вопросы:
+1. Базовые понятия RL
+2. Метод кросс-энтропии (табличный + нейронная сеть)
+Ноутбук:
+https://github.com/yandexdataschool/Practical_RL/blob/master/week01_intro/deep_crossentropy_method.ipynb
+
+
+
+Неделя 2:
+Вопросы:
+1. V(s), Q(s, a) - что это такое?
+2. Метод Policy iteration
+Ноутбук:
+https://github.com/yandexdataschool/Practical_RL/blob/master/week02_value_based/seminar_vi.ipynb
+
+
+
+Неделя 3:
+Вопросы:
+1. Q-learning, SARSA
+2. Exploration vs Explotation
+Ноутбук:
+https://github.com/yandexdataschool/Practical_RL/blob/master/week03_model_free/homework.ipynb
+
+
+
+Неделя 4:
+Вопросы:
+1. DQN
+2. Experience raplay
+3. Target network
+4. Double DQN
+Ноутбук:
+https://github.com/yandexdataschool/Practical_RL/blob/master/week04_approx_rl/homework_pytorch_main.ipynb
+
+
+
+Неделя 6:
+Вопросы:
+1. Policy gradient
+2. REINFORCE
+3. Actor-critic
+Ноутбук:
+https://github.com/yandexdataschool/Practical_RL/blob/master/week06_policy_based/reinforce_pytorch.ipynb
+
+
+
+Неделя 7:
+Вопросы:
+1. Применение RNN для генерации последовательностей
+2. Применение RL к дообучению моделей генерации последовательностей
+Ноутбук:
+https://github.com/yandexdataschool/Practical_RL/blob/master/week07_seq2seq/practice_torch.ipynb
+
+
+
+
+Удовлетворительно - все заполненные ноутбуки 
+Хорошо - ноутбуки + файл с ответами на все вопросы ~ по 0.5 страницы
+Отлично - ноутбуки + файл с ответами на все вопросы + беседа
+До 5 июня
